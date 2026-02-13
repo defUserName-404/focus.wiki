@@ -1,22 +1,22 @@
 # Focus App Wiki
 
-Welcome to the Focus App project wiki! This documentation provides a comprehensive guide for contributors, users, and maintainers. The wiki is organized into modular files for clarity and ease of navigation.
+## Quick Navigation
+- [Project Overview](pages/overview.md)
+- [Getting Started](pages/getting_started.md)
+- [Features](pages/features.md)
+- [Architecture](pages/architecture.md)
+- [Contributing](pages/contributing.md)
+- [FAQ](pages/faq.md)
+- [Changelog](pages/changelog.md)
 
-## Structure
-- [docs/wiki/overview.md](docs/wiki/overview.md): Project overview and goals
-- [docs/wiki/getting_started.md](docs/wiki/getting_started.md): Installation and setup instructions
-- [docs/wiki/features.md](docs/wiki/features.md): Feature list and usage guide
-- [docs/wiki/architecture.md](docs/wiki/architecture.md): Technical architecture and design
-- [docs/wiki/contributing.md](docs/wiki/contributing.md): Contribution guidelines
-- [docs/wiki/faq.md](docs/wiki/faq.md): Frequently asked questions
-- [docs/wiki/changelog.md](docs/wiki/changelog.md): Project changelog
+For structure and navigation, see [pages/_index.md](pages/_index.md).
 
 Add screenshots and release notes as needed.
 
 ---
 
 ## Navigation
-Each file in the wiki covers a specific topic. Start with the overview, then follow the getting started guide. Explore features, review architecture, and see how to contribute. For questions, check the FAQ. The changelog tracks project updates.
+Each file in the pages directory covers a specific topic. Start with the overview, then follow the getting started guide. Explore features, review architecture, and see how to contribute. For questions, check the FAQ. The changelog tracks project updates.
 
 ---
 
